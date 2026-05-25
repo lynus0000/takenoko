@@ -1,0 +1,32 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments (uv が自動生成)
+.venv/
+venv/
+
+# Build artifacts
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# 新人各自の作業ディレクトリは個人ローカル管理（PR で別途運用）
+# 必要に応じて users/<name>/ をホワイトリストで含める運用に変えてもよい
+users/*/
+!users/.gitkeep
+
+# uv.lock は reference の再現性のため **コミット対象**。除外しない。
